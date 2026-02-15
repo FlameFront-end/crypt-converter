@@ -1,0 +1,67 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1;
+  padding: 0 20px;
+  min-height: 0;
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 20px 0;
+}
+
+.amount {
+  font-weight: 300;
+  line-height: 1.1;
+  white-space: nowrap;
+  transition: font-size 0.1s ease;
+}
+
+.from {
+  color: #666666;
+}
+
+.to {
+  color: #ffffff;
+}
+
+.separator {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 1px;
+}
+
+.line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 0.5px;
+  background-color: #333333;
+}
+
+.swapButton {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  color: #999999;
+  cursor: pointer;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+  flex-shrink: 0;
+
+  &:active {
+    color: #ffffff;
+  }
+}

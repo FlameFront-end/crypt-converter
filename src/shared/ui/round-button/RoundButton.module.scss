@@ -1,0 +1,45 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  aspect-ratio: 1;
+  width: 100%;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    filter 0.15s ease;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1;
+
+  &:active {
+    filter: brightness(1.5);
+  }
+}
+
+.primary {
+  background-color: #333333;
+  color: #ffffff;
+}
+
+.secondary {
+  background-color: #a5a5a5;
+  color: #000000;
+  font-size: 22px;
+}
+
+.operation {
+  background-color: #ff9f0a;
+  color: #ffffff;
+  font-size: 32px;
+}
+
+.active.operation {
+  background-color: #ffffff;
+  color: #ff9f0a;
+}

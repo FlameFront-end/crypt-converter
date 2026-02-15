@@ -1,0 +1,90 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  z-index: 100;
+}
+
+.sheet {
+  width: 100%;
+  max-width: 480px;
+  max-height: 70vh;
+  background: #1c1c1e;
+  border-radius: 16px 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.handle {
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 0;
+}
+
+.handleBar {
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background: #555;
+}
+
+.header {
+  padding: 14px 20px 12px;
+  border-bottom: 0.5px solid #333;
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.list {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 14px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  -webkit-tap-highlight-color: transparent;
+
+  &:active {
+    background: rgba(255, 255, 255, 0.05);
+  }
+}
+
+.active {
+  background: rgba(255, 159, 10, 0.08);
+}
+
+.symbol {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  min-width: 56px;
+}
+
+.name {
+  font-size: 14px;
+  color: #999;
+  flex: 1;
+}
+
+.check {
+  color: #ff9f0a;
+  font-size: 18px;
+  font-weight: 600;
+}
