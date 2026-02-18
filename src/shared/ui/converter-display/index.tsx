@@ -26,16 +26,16 @@ function autoFontSize(
 
 const SwapIcon: FC = () => (
   <svg
-    width="20"
-    height="20"
-    viewBox="0 0 20 20"
+    width="28"
+    height="28"
+    viewBox="0 0 28 28"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
   >
     <path
-      d="M6.5 15V5M6.5 5L3.5 8M6.5 5L9.5 8M13.5 5v10M13.5 15l-3-3M13.5 15l3-3"
+      d="M8 21V7M8 7L4 11M8 7l4 4M20 7v14M20 21l-4-4M20 21l4-4"
       stroke="currentColor"
-      strokeWidth="1.5"
+      strokeWidth="2"
       strokeLinecap="round"
       strokeLinejoin="round"
     />
@@ -55,7 +55,7 @@ export const ConverterDisplay: FC<ConverterDisplayProps> = ({
     <div className={s.row}>
       <span
         className={`${s.amount} ${s.from}`}
-        style={{ fontSize: autoFontSize(fromAmount, 40, 10) }}
+        style={{ fontSize: autoFontSize(fromAmount, 48, 9) }}
       >
         {fromAmount}
       </span>
@@ -72,7 +72,7 @@ export const ConverterDisplay: FC<ConverterDisplayProps> = ({
     <div className={s.row}>
       <span
         className={`${s.amount} ${s.to}`}
-        style={{ fontSize: autoFontSize(toAmount, 56, 8) }}
+        style={{ fontSize: autoFontSize(toAmount, 64, 7) }}
       >
         {toAmount}
       </span>

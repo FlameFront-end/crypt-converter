@@ -25,6 +25,14 @@ export const HomeScreen: FC = () => {
 
   const selectedForPicker = pickerTarget === 'from' ? fromCoin : toCoin
 
+  const onKeyPress = (key: string) => {
+    if (key === 'units') {
+      openPicker('from')
+      return
+    }
+    handleKey(key)
+  }
+
   return (
     <div className={s.root}>
       <ConverterDisplay
@@ -40,7 +48,7 @@ export const HomeScreen: FC = () => {
       <Numpad
         activeOperation={operation}
         clearLabel={clearLabel}
-        onKeyPress={handleKey}
+        onKeyPress={onKeyPress}
       />
 
       {pickerTarget && (

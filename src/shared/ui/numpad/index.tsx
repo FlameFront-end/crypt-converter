@@ -4,6 +4,28 @@ import { RoundButton } from '@/shared/ui/round-button'
 
 import s from './Numpad.module.scss'
 
+const UnitsIcon: FC = () => (
+  <svg
+    width="24"
+    height="31"
+    viewBox="0 0 20 26"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <rect x="1" y="1" width="18" height="24" rx="3.5" fill="currentColor" />
+    <rect x="3.5" y="4" width="13" height="4.5" rx="1.2" fill="#333333" />
+    <rect x="3.5" y="11" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="8.5" y="11" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="13.5" y="11" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="3.5" y="15.5" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="8.5" y="15.5" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="13.5" y="15.5" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="3.5" y="20" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="8.5" y="20" width="3" height="3" rx="0.7" fill="#333333" />
+    <rect x="13.5" y="20" width="3" height="3" rx="0.7" fill="#333333" />
+  </svg>
+)
+
 const BackspaceIcon: FC = () => (
   <svg
     width="24"
@@ -46,7 +68,7 @@ const KEYS: KeyConfig[] = [
   { id: '3', label: '3' },
   { id: '+', label: '+', variant: 'operation' },
 
-  { id: '⁺⁄₋', label: '⁺⁄₋' },
+  { id: 'units', label: <UnitsIcon /> },
   { id: '0', label: '0' },
   { id: ',', label: ',' },
   { id: '=', label: '=', variant: 'operation' },

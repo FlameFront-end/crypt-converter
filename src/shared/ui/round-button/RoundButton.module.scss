@@ -13,7 +13,12 @@
     background-color 0.15s ease,
     color 0.15s ease,
     filter 0.15s ease;
-  font-size: 28px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    'Inter',
+    'Segoe UI',
+    sans-serif;
+  font-size: 30px;
   font-weight: 400;
   line-height: 1;
 
@@ -28,15 +33,22 @@
 }
 
 .secondary {
-  background-color: #a5a5a5;
-  color: #000000;
-  font-size: 22px;
+  background-color: #505050;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 500;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    'Inter',
+    'Segoe UI',
+    sans-serif;
 }
 
 .operation {
   background-color: #ff9f0a;
   color: #ffffff;
-  font-size: 32px;
+  font-size: 34px;
+  font-weight: 400;
 }
 
 .active.operation {

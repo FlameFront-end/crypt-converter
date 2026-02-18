@@ -16,10 +16,17 @@
 }
 
 .amount {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    'Inter',
+    'Segoe UI',
+    sans-serif;
   font-weight: 300;
   line-height: 1.1;
   white-space: nowrap;
   transition: font-size 0.1s ease;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
 }
 
 .from {
@@ -34,15 +41,7 @@
   position: relative;
   display: flex;
   align-items: center;
-  height: 1px;
-}
-
-.line {
-  position: absolute;
-  left: 0;
-  right: 0;
-  height: 0.5px;
-  background-color: #333333;
+  padding: 4px 0;
 }
 
 .swapButton {
@@ -51,17 +50,24 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
   background: none;
   border: none;
-  color: #999999;
+  color: #ff9f0a;
   cursor: pointer;
   padding: 0;
   -webkit-tap-highlight-color: transparent;
   flex-shrink: 0;
 
   &:active {
-    color: #ffffff;
+    opacity: 0.6;
   }
+}
+
+.line {
+  flex: 1;
+  height: 0.5px;
+  background-color: #333333;
+  margin-left: 8px;
 }

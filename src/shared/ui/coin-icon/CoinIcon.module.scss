@@ -1,0 +1,22 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+  color: #ffffff;
+}
+
+.sm {
+  width: 24px;
+  height: 24px;
+  font-size: 9px;
+}
+
+.md {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+}

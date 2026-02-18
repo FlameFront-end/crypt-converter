@@ -1,4 +1,6 @@
 @import './reset.css';
+@import '@fontsource/inter/200.css';
+@import '@fontsource/inter/300.css';
 @import '@fontsource/inter/400.css';
 @import '@fontsource/inter/500.css';
 @import '@fontsource/inter/600.css';
@@ -6,8 +8,9 @@
 
 :root {
   font-family:
-    -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI',
-    Roboto, Helvetica, Arial, sans-serif;
+    -apple-system, BlinkMacSystemFont, 'SF Pro Display',
+    'Inter',
+    'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   font-weight: 400;
 
   color-scheme: dark;
